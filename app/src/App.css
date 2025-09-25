@@ -1,0 +1,10 @@
+/* index.css or App.css */
+.backg {
+  margin: 0;
+  padding: 0;
+  background-color: #0d1117; /* darker shade, almost black */
+  color: #e0e0e0; /* light gray text for good contrast */
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  width: 100%;
+}

@@ -1,0 +1,138 @@
+/* Root styling */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #1a1f2b; /* Dark background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #e3eaf5;
+}
+
+/* Container for the entire profile section */
+.prfile-container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 40px;
+  background-color: #252c3a;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Heading style */
+.prfile-container h1 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #90caf9;
+  letter-spacing: 1px;
+}
+
+/* Each profile field wrapper */
+.profile-save {
+  width: 100%;
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+  text-align: left;
+}
+
+/* Labels and spans */
+.profile-save span,
+.profile-save label {
+  font-weight: 600;
+  color: #e0e5f1;
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* NEW: Styling the label + input wrapper */
+.profile-save .input-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* Adds space between text and input */
+}
+
+/* Input Fields */
+.profile-save input[type="text"] {
+  width: 260px;
+  padding: 8px 12px;
+  font-size: 0.95rem;
+  background-color: #2a3442;
+  color: #e3eaf5;
+  border: 1.5px solid #444e5e;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.profile-save input[type="text"]:focus {
+  border-color: #90caf9;
+  box-shadow: 0 0 6px rgba(144, 202, 249, 0.2);
+}
+
+.profile-save input[type="text"]::placeholder {
+  color: #9aaabf;
+  font-size: 0.9rem;
+}
+
+/* Buttons */
+#profile-save,
+.prfile-container > button {
+  padding: 10px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  margin: 10px 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+/* "Update Profile" button - green */
+.prfile-container > button {
+  background-color: #4caf50;
+  color: white;
+}
+
+.prfile-container > button:hover {
+  background-color: #449d48;
+  transform: scale(1.02);
+}
+
+/* "Save Changes" button - orange */
+#profile-save {
+  background-color: #ff9800;
+  color: white;
+}
+
+#profile-save:hover {
+  background-color: #e68900;
+  transform: scale(1.02);
+}
+
+/* Responsive layout for mobile */
+@media (max-width: 600px) {
+  .prfile-container {
+    padding: 25px;
+    margin: 30px 20px;
+  }
+
+  .prfile-container h1 {
+    font-size: 2rem;
+  }
+
+  .profile-save {
+    font-size: 1rem;
+  }
+
+  #profile-save,
+  .prfile-container > button {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .profile-save input[type="text"] {
+    width: 100%;
+  }
+}

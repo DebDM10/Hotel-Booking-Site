@@ -1,0 +1,164 @@
+/* Outer container centers everything */
+.login-page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #0f172a; /* deep navy blue */
+  color: #f1f5f9;
+  padding: 2rem;
+  box-sizing: border-box;
+  animation: fadeInSlideUp 0.6s ease-out;
+}
+
+/* Enlarged and centered card */
+#loginpage-form {
+  background-color: #1e293b;
+  padding: 4rem 3rem;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 650px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  box-sizing: border-box;
+  animation: popIn 0.5s ease-out;
+}
+
+/* Field containers */
+#loginpage-email,
+#loginpage-password {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 1.2rem;
+}
+
+/* Input fields enlarged */
+#loginpage-form input {
+  width: 100%;
+  padding: 16px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  background-color: #334155;
+  color: #f8fafc;
+  box-sizing: border-box;
+  transition: all 0.25s ease;
+}
+
+#loginpage-form input::placeholder {
+  color: #cbd5e1;
+}
+
+#loginpage-form input:focus {
+  outline: none;
+  background-color: #1e293b;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.4);
+  transform: scale(1.01);
+}
+
+/* Error messages */
+#loginpage-form label {
+  color: #f87171;
+  font-size: 0.95rem;
+  margin-top: 4px;
+}
+
+/* Larger login button */
+#loginpage-form button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  background-color: #3b82f6;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#loginpage-form button:hover {
+  background-color: #2563eb;
+  transform: scale(1.02);
+}
+
+/* Google login section */
+#loginpage-google {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.google-login-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 24px;
+  background-color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #000000;
+  font-weight: 500;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease;
+}
+
+.google-login-btn:hover {
+  transform: scale(1.05);
+}
+
+/* Sign-up link styling */
+#loginpage-signup {
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 1.1rem;
+  color: #cbd5e1;
+}
+
+#loginpage-signupbut {
+  color: #3b82f6;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 6px;
+  text-decoration: underline;
+}
+
+/* Page title */
+h1 {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 2rem;
+  color: #e2e8f0;
+  animation: fadeInSlideUp 0.7s ease-out;
+}
+
+/* Animations */
+@keyframes fadeInSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
